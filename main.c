@@ -8,5 +8,5 @@ int main(void) {
     ColorHSV greenHSV = rgb_to_hsv(green);
     Color newgreen = hsv_to_rgb(greenHSV);
     printf("%d, %d, %d\n", newgreen.r, newgreen.g, newgreen.b);
-	return 0; 
+	return 0;
 }
