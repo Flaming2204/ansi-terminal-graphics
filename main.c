@@ -9,7 +9,8 @@ int main(void) {
     Color newgreen = hsv_to_rgb(greenHSV);
     printf("%d, %d, %d\n", newgreen.r, newgreen.g, newgreen.b);
     block((Color){255,0,0});
-    block((Color){0,255,0});
-    block((Color){0,0,255});
+    pixel_u((Color){255,0,0});
+    pixel_d((Color){255,0,0});
+    printf("\n");
 	return 0;
 }

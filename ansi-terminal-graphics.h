@@ -24,6 +24,8 @@ void hello_world();
 void printfc(Color c, char *fmt, ...);
 
 void block(Color c);
+void pixel_u(Color c);
+void pixel_d(Color c);
 
 #endif //ANSI_TERMINAL_GRAPHICS_H
 
@@ -127,6 +129,12 @@ void printfc(Color c, char *fmt, ...) {
 
 void block(Color c) {
     printf("\033[38;2;%d;%d;%dm█", c.r, c.g, c.b);
+}
+void pixel_u(Color c) {
+    printf("\033[38;2;%d;%d;%dm▀", c.r, c.g, c.b);
+}
+void pixel_d(Color c) {
+    printf("\033[38;2;%d;%d;%dm▄", c.r, c.g, c.b);
 }
 
 #endif //ANSI_TERMINAL_GRAPHICS_IMPLEMENTATION
