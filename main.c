@@ -8,5 +8,8 @@ int main(void) {
     ColorHSV greenHSV = rgb_to_hsv(green);
     Color newgreen = hsv_to_rgb(greenHSV);
     printf("%d, %d, %d\n", newgreen.r, newgreen.g, newgreen.b);
+    block((Color){255,0,0});
+    block((Color){0,255,0});
+    block((Color){0,0,255});
 	return 0;
 }
